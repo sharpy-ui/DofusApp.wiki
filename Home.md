@@ -1,6 +1,6 @@
 Welcome to the DofusApp wiki!
 
-**Authentification		**
+**Authentification
 	Gestion Haapi	OK
 	Connexion	OK
 **Serveur		**
